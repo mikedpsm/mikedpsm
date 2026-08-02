@@ -4,7 +4,7 @@
 - **Fullstack Web Developer** Certified by Cubos Academy ✅
 - **Clean Code & Clean Architecture** Certified by branas.io ✅
 - **MBA** in Full Cycle Architecture ✅
-- ⚡ English level: **C1**
+- ⚡ English level: **C2**
 <br><br>
 
 ### Back-end
