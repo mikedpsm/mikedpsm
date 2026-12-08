@@ -1,4 +1,5 @@
-💻 **Back end developer @ Avanade**
+💻 **Software Engineer @ Avanade**
+- **Building calculodoadvogado.com**
 - **Game Design** gratuation complete ✅
 - **Computer Science** graduation complete ✅
 - **Fullstack Web Developer** Certified by Cubos Academy ✅
